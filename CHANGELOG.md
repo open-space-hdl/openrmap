@@ -6,6 +6,13 @@ feature and a patch version for a fix.
 
 ## [Unreleased]
 
+### Changed
+
+- Technology readiness level 4 for the RMAP Target: hardware test of the reference system spfi_compress on the AMD
+  VCK190 evaluation kit with commands from a commercial SpaceFibre interface, 23 of 23 test cases passed, timing met.
+  The Initiator and the passthrough stay at TRL 3. README badge and status, and the section Technology readiness of
+  the roadmap with the scope, what TRL 4 does not cover and the next steps.
+
 ## [0.1.2] - 2026-11-18
 
 Maintenance release on Open Logic 4.8.0-ft.2 (1f4a6c3), based on Open Logic 4.8.0. Ports, generics, stream formats

@@ -1,6 +1,6 @@
 # OpenRMAP
 
-[![TRL 3](docs/img/trl-3.svg)](https://openspacehdl.org/trl/)
+[![TRL 4](docs/img/trl-4.svg)](https://openspacehdl.org/trl/)
 
 OpenRMAP is an open Remote Memory Access Protocol (RMAP) implementation that is based on the Open Logic VHDL
 Library. It implements an RMAP Target and an RMAP Initiator according to ECSS-E-ST-50-52C (SpaceWire: Remote memory
@@ -11,9 +11,12 @@ buffers use the fault-tolerant entities of [Open Logic](https://github.com/open-
 
 ## Status
 
-**Technology readiness level: TRL 3** (fully verified by simulation). The core has not been tested on
-hardware yet and has no flight heritage; see [what the levels mean](https://openspacehdl.org/trl/) and the next
-steps in the [roadmap](docs/roadmap.md#technology-readiness).
+**Technology readiness level: TRL 4** (tested on hardware in the laboratory) for the RMAP Target, in the Open Space
+HDL reference system spfi_compress on the AMD VCK190 evaluation kit: write, read and verified commands with
+authorisation and the error statuses of the Target, from a commercial SpaceFibre interface. The RMAP Initiator and
+the passthrough of other protocols were not exercised on hardware and are verified by simulation (TRL 3). The core
+has no flight heritage; see [what the levels mean](https://openspacehdl.org/trl/), and the evidence, the scope and
+the next steps in the [roadmap](docs/roadmap.md#technology-readiness).
 
 The core is complete and verified in simulation (GHDL and QuestaSim, 54 test cases at unit and core level, statement,
 branch and state machine coverage closed, see [docs/coverage.md](docs/coverage.md)); the
@@ -21,8 +24,8 @@ branch and state machine coverage closed, see [docs/coverage.md](docs/coverage.m
 access each other's memory through a packet network model, pass packets of other protocols, report injected network
 faults with the status codes of the standard, and answer the commands of ECSS Annex A.4 with the replies of Annex A.4.
 The [user guide](docs/user_guide.md) contains the conformance statement and the product characteristics of ECSS
-clause 5.8. Synthesis results on a target device and a hardware test as part of a reference system of the family are
-open; see [docs/roadmap.md](docs/roadmap.md).
+clause 5.8. The Target configuration met timing on the AMD Versal AI Core XCVC1902 at 150 MHz in the reference
+system; see [docs/roadmap.md](docs/roadmap.md).
 
 ## Documentation
 
