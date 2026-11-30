@@ -17,7 +17,8 @@ XCVC1902), 2026-11-25, with OpenRMAP 0.1.2: 23 of 23 test cases passed against a
 which sent every RMAP command of the run to the Target; the device image met every timing constraint (worst negative
 slack 0.529 ns at the system clock of 150 MHz, which clocks the core). In the system, `omap_core` uses 3935 LUTs and
 3464 flip-flops. The system's hardware test plan and report are the evidence; they state which requirements of the
-core each test case exercised.
+core each test case exercised. Version 1.0.0 has the HDL of 0.1.2 unchanged (sources, testbenches and Open Logic pin),
+so the evidence applies to it.
 
 ### Scope of TRL 4
 

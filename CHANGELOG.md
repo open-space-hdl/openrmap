@@ -1,10 +1,19 @@
 # Changelog
 
-The notable changes of OpenRMAP. The versions follow semantic versioning: 0.y.z while the core is at TRL 3, a
-major version for an incompatible change of ports, stream formats, generics or register map, a minor version for a
-feature and a patch version for a fix.
+The notable changes of OpenRMAP. The versions follow semantic versioning: the versions 0.y.z were verified by
+simulation (TRL 3), and 1.0.0 is the first release at TRL 4 (tested on hardware in a reference system; the roadmap
+states the scope). A major version marks an incompatible change of ports, stream formats, generics or register map, a
+minor version a feature and a patch version a fix.
 
 ## [Unreleased]
+
+## [1.0.0] - 2026-11-30
+
+First release at TRL 4: the RMAP Target was tested on hardware in the laboratory, in the reference system
+spfi_compress; the RMAP Initiator and the passthrough stay at TRL 3. The HDL, the testbenches, the ports, generics,
+stream formats, the register map and the Open Logic pin (4.8.0-ft.2) are those of 0.1.2; the major version marks TRL
+4, not an incompatible change. The verification of 0.1.2 therefore applies: 107 of 107 tests in GHDL and in QuestaSim
+with code coverage, `lint/synth_check.py` with 151 configurations, and the code coverage of `docs/coverage.md`.
 
 ### Changed
 
